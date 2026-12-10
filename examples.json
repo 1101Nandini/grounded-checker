@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Supported",
+    "reference": "Locker rentals include one key. Replacement keys cost $8.",
+    "answer": "Locker rentals include one key.\n- Replacement keys cost $8!",
+    "expected": ["supported", "supported"]
+  },
+  {
+    "name": "Unsupported",
+    "reference": "Class credits expire after 60 days. Customers can transfer unused credits to another member.",
+    "answer": "Customers can exchange unused class credits for cash.",
+    "expected": ["unsupported"]
+  },
+  {
+    "name": "Mixed",
+    "reference": "Weekend bike reservations require a $20 deposit. Helmets cost $5 to rent.",
+    "answer": "Weekend bike reservations require a $20 deposit; helmets are included for free.",
+    "expected": ["supported", "unsupported"]
+  }
+]
